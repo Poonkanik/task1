@@ -3,38 +3,38 @@
 <head>
   <meta charset="UTF-8" />
   <title>Word Detective</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <!-- Bootstrap 5 -->
+ 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Custom CSS -->
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<!-- HEADER -->
-<header class="worksheet-header">
-  <div class="top-banner"></div>
 
-  <div class="container position-relative pt-4 pb-3">
-    <img src="assets/images/zoom-lens.png" class="lens-img img-fluid" alt="Lens">
+<div class="worksheet-header">
+  <div class="top-gradient"></div>
 
-    <p class="page-text">BUILD FLUENCY, PAGE 28</p>
+  <img src="images/lens.png" class="lens-img" alt="lens">
+
+  <div class="container py-4">
+    <small class="page-text">BUILD FLUENCY, PAGE 28</small>
     <h1 class="title">Word Detective</h1>
-    <p class="subtitle">Search for words with these high-frequency syllables!</p>
+    <p class="subtitle">
+      Search for words with these high-frequency syllables!
+    </p>
   </div>
-</header>
+</div>
 
-<!-- CONTENT -->
-<main class="container worksheet">
 
-  <!-- CLOSED -->
+
+<div class="container content-area">
+
+
   <h3 class="section-title">Closed</h3>
-  <div class="row">
+  <div class="row g-4">
     <div class="col-md-6">
-      <p class="syllable">el</p>
+      <div class="syllable">el</div>
       <input class="example" value="elevator" readonly>
       <input class="entry" placeholder="Type your word">
       <input class="entry">
@@ -42,7 +42,7 @@
     </div>
 
     <div class="col-md-6">
-      <p class="syllable">est</p>
+      <div class="syllable">est</div>
       <input class="example" value="smallest" readonly>
       <input class="entry">
       <input class="entry">
@@ -50,35 +50,35 @@
     </div>
   </div>
 
-  <!-- OPEN -->
-  <h3 class="section-title mt-4">Open</h3>
-  <div class="row">
-    <div class="col-md-3">
-      <p class="syllable">la</p>
+
+  <h3 class="section-title mt-5">Open</h3>
+  <div class="row g-4">
+    <div class="col-md-3 col-sm-6">
+      <div class="syllable">la</div>
       <input class="example" value="lazy" readonly>
       <input class="entry" placeholder="Type your word">
       <input class="entry">
       <input class="entry">
     </div>
 
-    <div class="col-md-3">
-      <p class="syllable">pa</p>
+    <div class="col-md-3 col-sm-6">
+      <div class="syllable">pa</div>
       <input class="example" value="paper" readonly>
       <input class="entry">
       <input class="entry">
       <input class="entry">
     </div>
 
-    <div class="col-md-3">
-      <p class="syllable">po</p>
+    <div class="col-md-3 col-sm-6">
+      <div class="syllable">po</div>
       <input class="example" value="polite" readonly>
       <input class="entry">
       <input class="entry">
       <input class="entry">
     </div>
 
-    <div class="col-md-3">
-      <p class="syllable">vi</p>
+    <div class="col-md-3 col-sm-6">
+      <div class="syllable">vi</div>
       <input class="example" value="vibrate" readonly>
       <input class="entry">
       <input class="entry">
@@ -86,19 +86,18 @@
     </div>
   </div>
 
-  <!-- R-CONTROLLED -->
-  <h3 class="section-title mt-4">r-controlled</h3>
-  <div class="row">
+  <h3 class="section-title mt-5">r-controlled</h3>
+  <div class="row g-4">
     <div class="col-md-6">
-      <p class="syllable">for</p>
+      <div class="syllable">for</div>
       <input class="example" value="forget" readonly>
-      <input class="entry">
+      <input class="entry" placeholder="Type your word">
       <input class="entry">
       <input class="entry">
     </div>
 
     <div class="col-md-6">
-      <p class="syllable">lar</p>
+      <div class="syllable">lar</div>
       <input class="example" value="larger" readonly>
       <input class="entry">
       <input class="entry">
@@ -106,19 +105,19 @@
     </div>
   </div>
 
-  <!-- FINAL STABLE -->
-  <h3 class="section-title mt-4">final stable</h3>
-  <div class="row mb-5">
+
+  <h3 class="section-title mt-5">final stable</h3>
+  <div class="row g-4 mb-5">
     <div class="col-md-6">
-      <p class="syllable">sion</p>
+      <div class="syllable">sion</div>
       <input class="example" value="television" readonly>
-      <input class="entry">
+      <input class="entry" placeholder="Type your word">
       <input class="entry">
       <input class="entry">
     </div>
 
     <div class="col-md-6">
-      <p class="syllable">ture</p>
+      <div class="syllable">ture</div>
       <input class="example" value="picture" readonly>
       <input class="entry">
       <input class="entry">
@@ -126,7 +125,7 @@
     </div>
   </div>
 
-</main>
+</div>
 
 </body>
 </html>
